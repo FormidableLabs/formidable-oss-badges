@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Owl from "../assets/featuredLogos/owl.svg"
-import OwlSimple from "../assets/featuredLogos/owl-simple.svg"
+import Owl from "../assets/featuredLogos/owl.svg?react"
+import OwlSimple from "../assets/featuredLogos/owl-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

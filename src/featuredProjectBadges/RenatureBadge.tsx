@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Renature from "../assets/featuredLogos/renature.svg"
-import RenatureSimple from "../assets/featuredLogos/renature-simple.svg"
+import Renature from "../assets/featuredLogos/renature.svg?react"
+import RenatureSimple from "../assets/featuredLogos/renature-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {
