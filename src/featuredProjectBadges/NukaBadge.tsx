@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Nuka from "../assets/featuredLogos/nuka.svg"
-import NukaSimple from "../assets/featuredLogos/nuka-simple.svg"
+import Nuka from "../assets/featuredLogos/nuka.svg?react"
+import NukaSimple from "../assets/featuredLogos/nuka-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

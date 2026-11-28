@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Urql from "../assets/featuredLogos/urql.svg"
-import UrqlSimple from "../assets/featuredLogos/urql-simple.svg"
+import Urql from "../assets/featuredLogos/urql.svg?react"
+import UrqlSimple from "../assets/featuredLogos/urql-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

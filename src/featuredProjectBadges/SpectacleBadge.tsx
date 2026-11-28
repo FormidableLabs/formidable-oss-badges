@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Spectacle from "../assets/featuredLogos/spectacle.svg"
-import SpectacleSimple from "../assets/featuredLogos/spectacle-simple.svg"
+import Spectacle from "../assets/featuredLogos/spectacle.svg?react"
+import SpectacleSimple from "../assets/featuredLogos/spectacle-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {
