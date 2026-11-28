@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import FigLog from "../assets/featuredLogos/figlog.svg"
-import FigLogSimple from "../assets/featuredLogos/figlog-simple.svg"
+import FigLog from "../assets/featuredLogos/figlog.svg?react"
+import FigLogSimple from "../assets/featuredLogos/figlog-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

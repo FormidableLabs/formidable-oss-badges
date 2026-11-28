@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import CloudSplice from "../assets/featuredLogos/cloudsplice.svg"
-import CloudSpliceSimple from "../assets/featuredLogos/cloudsplice-simple.svg"
+import CloudSplice from "../assets/featuredLogos/cloudsplice.svg?react"
+import CloudSpliceSimple from "../assets/featuredLogos/cloudsplice-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

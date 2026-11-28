@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Victory from "../assets/featuredLogos/victory.svg"
-import VictorySimple from "../assets/featuredLogos/victory-simple.svg"
+import Victory from "../assets/featuredLogos/victory.svg?react"
+import VictorySimple from "../assets/featuredLogos/victory-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

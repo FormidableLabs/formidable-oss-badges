@@ -3,16 +3,17 @@ import react from "@vitejs/plugin-react"
 import { defineConfig } from "vite"
 import dts from "vite-plugin-dts"
 import tsconfigPaths from "vite-tsconfig-paths"
-import postcss from "rollup-plugin-postcss"
 import svgr from "vite-plugin-svgr"
 import * as packageJson from "./package.json"
 
 export default defineConfig({
   plugins: [
     react(),
-    svgr({ exportAsDefault: true, svgrOptions: { svgo: false } }),
+    svgr(),
     tsconfigPaths(),
     dts({
+      entryRoot: ".",
+      exclude: ["node_modules/**", "**/*.stories.tsx"],
       insertTypesEntry: true,
     }),
   ],
@@ -22,16 +23,12 @@ export default defineConfig({
       name: "formidable-oss-badges",
       formats: ["es", "cjs"],
       fileName: format => `formidable-oss-badges.${format}.js`,
+      cssFileName: "style",
     },
     rollupOptions: {
       external: [
         ...Object.keys(packageJson.peerDependencies),
         "react/jsx-runtime",
-      ],
-      plugins: [
-        postcss({
-          modules: true,
-        }),
       ],
     },
   },
