@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Groqd from "../assets/featuredLogos/groqd.svg"
-import GroqdSimple from "../assets/featuredLogos/groqd-simple.svg"
+import Groqd from "../assets/featuredLogos/groqd.svg?react"
+import GroqdSimple from "../assets/featuredLogos/groqd-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

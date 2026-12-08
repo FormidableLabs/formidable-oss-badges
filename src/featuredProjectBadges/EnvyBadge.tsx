@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import Envy from "../assets/featuredLogos/envy.svg"
-import EnvySimple from "../assets/featuredLogos/envy-simple.svg"
+import Envy from "../assets/featuredLogos/envy.svg?react"
+import EnvySimple from "../assets/featuredLogos/envy-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {

@@ -1,7 +1,7 @@
 import clsx from "clsx"
 import { CSSProperties, SVGProps } from "react"
-import AMA from "../assets/featuredLogos/ama.svg"
-import AMASimple from "../assets/featuredLogos/ama-simple.svg"
+import AMA from "../assets/featuredLogos/ama.svg?react"
+import AMASimple from "../assets/featuredLogos/ama-simple.svg?react"
 import styles from "../styles.module.css"
 
 type Props = SVGProps<SVGElement> & {
